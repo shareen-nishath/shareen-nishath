@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="90" rx="14" fill="url(#footBg)"/>
+  <rect x="0" y="0" width="1200" height="5" rx="2" fill="url(#footGrad)"/>
+  <text x="600" y="53" text-anchor="middle" font-family="Segoe UI, -apple-system, Roboto, Arial, sans-serif" font-size="18" font-weight="600" fill="#E2E8F0" letter-spacing="0.4">
+    Learning, building and growing one project at a time  🚀
+  </text>
+</svg>

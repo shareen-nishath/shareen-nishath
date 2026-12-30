@@ -1,25 +1,26 @@
-<!-- Header Banner -->
+<!-- Custom Local Header Banner (Always loads cleanly on GitHub) -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:06B6D4&height=180&section=header&text=Shareen%20Nishath&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Aspiring%20AI%20Engineer&descSize=18&descAlignY=62&animation=fadeIn" alt="Shareen Nishath Banner" />
+  <img width="100%" src="./assets/banner.svg" alt="Shareen Nishath Banner" />
 </p>
 
 <!-- Animated Typing Subtitle -->
 <p align="center">
   <a href="https://github.com/shareen-nishath">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Final-Year+B.Tech+%7C+AI+%26+Data+Science;Building+Computer+Vision+%26+ML+Pipelines;Python+%E2%80%A2+YOLOv8+%E2%80%A2+OpenCV+%E2%80%A2+FastAPI+%E2%80%A2+Streamlit;Turning+Ideas+Into+Real-World+AI+Apps+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=B.Tech+AI+%26+Data+Science+%2727;Building+Computer+Vision+%26+ML+Pipelines;Python+%E2%80%A2+YOLOv8+%E2%80%A2+OpenCV+%E2%80%A2+FastAPI+%E2%80%A2+Streamlit;Turning+Ideas+Into+Real-World+AI+Apps" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Top Social & Metric Badges -->
+<!-- Profile Highlight Badges (no views/followers) -->
 <p align="center">
-  <a href="https://github.com/shareen-nishath">
-    <img src="https://komarev.com/ghpvc/?username=shareen-nishath&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/shareen-nishath?tab=followers">
-    <img src="https://img.shields.io/github/followers/shareen-nishath?label=Followers&style=for-the-badge&color=2563EB&logo=github" alt="GitHub Followers" />
-  </a>
+  <img src="https://img.shields.io/badge/B.Tech_AI_%26_DS-'27-7C3AED?style=for-the-badge" alt="B.Tech AI & DS '27" />
   <a href="https://www.linkedin.com/in/shareen-nishath-4a4559222/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/shareen-nishath/shareen-portfolio" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-View-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:shareennishath02@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -29,13 +30,13 @@
 
 ```yaml
 name: Shareen Nishath
-degree: B.Tech in Artificial Intelligence & Data Science (Final Year)
+education: B.Tech in Artificial Intelligence & Data Science (Class of 2027)
 focus: [Computer Vision, Machine Learning, Generative AI, Full-Stack Python]
 currently: Building practical end-to-end AI applications & sharpening problem-solving
 goal: Engineering intelligent, reliable, and impactful technology solutions
 ```
 
-- 🎓 Final-year **B.Tech** student in **Artificial Intelligence & Data Science**.
+- 🎓 **B.Tech** student in **Artificial Intelligence & Data Science ('27)**.
 - 🤖 Passionate about **Computer Vision**, **Machine Learning**, and **Generative AI**.
 - 💻 Developing full-stack & AI apps with **Python, SQL, FastAPI, Flask, and Streamlit**.
 - 🔍 Focused on moving beyond toy notebooks to clean, deployable, evaluated pipelines.
@@ -92,11 +93,6 @@ goal: Engineering intelligent, reliable, and impactful technology solutions
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shareen-nishath&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=7C3AED&count_private=true" alt="Shareen's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shareen-nishath&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&langs_count=6" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=shareen-nishath&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=60A5FA" alt="GitHub Streak" />
 </p>
 
@@ -129,7 +125,7 @@ goal: Engineering intelligent, reliable, and impactful technology solutions
   </a>
 </p>
 
-<!-- Footer Wave -->
+<!-- Custom Local Footer Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:7C3AED&height=110&section=footer&text=Learning%2C%20building%20and%20growing%20one%20project%20at%20a%20time%20%F0%9F%9A%80&fontSize=16&fontColor=ffffff&fontAlignY=72" alt="Footer" />
+  <img width="100%" src="./assets/footer.svg" alt="Learning, building and growing one project at a time" />
 </p>
