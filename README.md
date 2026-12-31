@@ -90,17 +90,6 @@ goal: Engineering intelligent, reliable, and impactful technology solutions
 
 ---
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shareen-nishath&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=60A5FA" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shareen-nishath&theme=tokyo-night&bg_color=0D1117&color=60A5FA&line=7C3AED&point=06B6D4&area=true&hide_border=true" alt="Activity Graph" />
-</p>
-
----
 
 ### 🌱 Currently Focusing On
 
